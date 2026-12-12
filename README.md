@@ -1,21 +1,27 @@
-### Hi, I'm Marcin 👋
+# Marcin Grzebyk
 
-Senior Software Engineer at **GFT Technologies**: full-stack web apps for
-banking and automotive finance, and lately the AI agents that help ship them.
+**Senior Software Engineer · TypeScript, React, Node.js, AWS**
 
-- 🚗 Building multi-market frontend for a global vehicle brand's financial-services platform (React, Node.js)
-- 🤖 Designed and delivered an agentic platform that turns Jira tickets into fixes, PR reviews and small code changes
-- 📈 Came from ad tech: tracking, ad formats and contributions to [Prebid.js](https://github.com/prebid/Prebid.js)
+I build full-stack financial applications and AI tooling for software teams. At GFT Technologies, I work on vehicle-finance products across markets, from REST API contracts to reusable React components.
 
-**Stack:** TypeScript · React · Next.js · Angular · Node.js · NestJS · AWS · Python · Claude Code / Codex
+## Featured work: AI engineering platform
 
-### Selected projects
+I designed the platform and led its staged rollout. It takes requests from tools like Jira and GitHub and turns them into pull request reviews or small code changes.
 
-| | |
-|---|---|
-| [**ultimate-reduction-planner**](https://github.com/marcin15g/ultimate-reduction-planner) | Meal planner with per-person calorie targets and auto-generated shopping lists. Next.js 16, SQLite |
-| [**ai-devs-4-scripts**](https://github.com/marcin15g/ai-devs-4-scripts) | AI agent solutions from the AI_devs 4 course: Claude tool use, vision, webhooks |
-| [**plant_pal**](https://github.com/marcin15g/plant_pal) | Flutter app for plant collections with a watering assistant. Firebase |
-| [**marcin15g.github.io**](https://github.com/marcin15g/marcin15g.github.io) | This portfolio. Next.js static export on GitHub Pages |
+Two details I owned: preventing overlapping scheduled runs and limiting which repositories an agent can access through team-level permissions.
 
-🌐 [marcin15g.github.io](https://marcin15g.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/marcin-grzebyk-28949b1a1)
+[Read the project overview](https://marcin15g.github.io/#featured)
+
+## Selected projects
+
+| Project | What to look at |
+| --- | --- |
+| [Meal planner](https://github.com/marcin15g/ultimate-reduction-planner) | Per-person calorie targets and generated shopping lists. Built with Next.js and SQLite. |
+| [AI news pipeline](https://github.com/marcin15g/marcin15g.github.io#ai-news-feed) | GitHub Actions validates each digest and only auto-merges news-only additions before publishing to [GitHub Pages](https://marcin15g.github.io/news/) and [RSS](https://marcin15g.github.io/news/feed.xml). |
+| [AI_devs coursework](https://github.com/marcin15g/ai-devs-4-scripts) | Hands-on exercises with Claude tool use, vision, and webhooks. |
+
+## Open source
+
+I contributed to the JustPremium bidder adapter in Prebid.js, including [supply-chain object support](https://github.com/prebid/Prebid.js/pull/7506) and [user sync pixel support](https://github.com/prebid/Prebid.js/pull/8249).
+
+[Portfolio](https://marcin15g.github.io/) · [LinkedIn](https://www.linkedin.com/in/marcin-grzebyk-28949b1a1)
